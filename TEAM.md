@@ -10,7 +10,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
+| 1 | @SonVinUni | | | Phân tích dữ liệu: biến đại diện, tính tay, giao thoa và thiếu nhân khẩu học |
 | 2 | | | | |
 
 ## Vai trong ba chu trình và Lab 10
@@ -29,7 +29,7 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @SonVinUni
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Soát 10 đặc trưng đề xuất và tính tay tỷ lệ duyệt, TPR trên 20 hồ sơ.
+- Điều học được: Cùng tỷ lệ duyệt 0.50 vẫn có thể khác cơ hội; trong mẫu này TPR của nữ thấp hơn nam.
