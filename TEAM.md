@@ -10,7 +10,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub       | Họ và tên       | MSSV        | Phân công                                                                                      |
 | --: | ---------------- | --------------- | ----------- | ---------------------------------------------------------------------------------------------- |
-|   1 | @SonVinUni       |                 |             | Chu trình 1–2: biến đại diện và tính tay; Phần B mục 1 (giao thoa) và 4 (thiếu nhân khẩu học)  |
+|   1 | @SonVinUni       | Võ Sỹ Thái Sơn  | 2A202603623 | Chu trình 1–2: biến đại diện và tính tay; Phần B mục 1 (giao thoa) và 4 (thiếu nhân khẩu học)  |
 |   2 | @chesschillchill | Nguyễn Tiến Đạt | 2A202603752 | Mô hình gốc v1, chọn DI/ngưỡng; Phần B mục 2 (Rashomon) và 3 (đường khiếu nại)                 |
 |   3 | @anhphongtrng    | Trần Nguyễn Anh Phong | 2A202603629 | Giảm thiểu v2, kiểm định/giải thích và thư từ chối; Phần B mục 5 (fairness theatre)            |
 |   4 | tqhungdl         |                 |             | Phần B mục 0 và 6; tích hợp Checkpoint 2, model card, sổ đăng ký, đánh giá tác động và Charter |
@@ -34,7 +34,7 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 ### @SonVinUni
 
 - Việc đã làm: Soát 10 đặc trưng đề xuất và tính tay tỷ lệ duyệt, TPR trên 20 hồ sơ.
-- Điều học được: Cùng tỷ lệ duyệt 0.50 vẫn có thể khác cơ hội; trong mẫu này TPR của nữ thấp hơn nam.
+- Điều học được: Cùng tỷ lệ duyệt 0.50 vẫn có thể khác cơ hội, trong mẫu này TPR của nữ thấp hơn nam.
 
 ### @tqhungdl
 
