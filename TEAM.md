@@ -12,7 +12,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 | --: | ---------------- | --------------- | ----------- | ---------------------------------------------------------------------------------------------- |
 |   1 | @SonVinUni       |                 |             | Chu trình 1–2: biến đại diện và tính tay; Phần B mục 1 (giao thoa) và 4 (thiếu nhân khẩu học)  |
 |   2 | @chesschillchill | Nguyễn Tiến Đạt | 2A202603752 | Mô hình gốc v1, chọn DI/ngưỡng; Phần B mục 2 (Rashomon) và 3 (đường khiếu nại)                 |
-|   3 | @anhphongtrng    |                 |             | Giảm thiểu v2, kiểm định/giải thích và thư từ chối; Phần B mục 5 (fairness theatre)            |
+|   3 | @anhphongtrng    | Trần Nguyễn Anh Phong | 2A202603629 | Giảm thiểu v2, kiểm định/giải thích và thư từ chối; Phần B mục 5 (fairness theatre)            |
 |   4 | tqhungdl         |                 |             | Phần B mục 0 và 6; tích hợp Checkpoint 2, model card, sổ đăng ký, đánh giá tác động và Charter |
 
 ## Vai trong ba chu trình và Lab 10
@@ -45,3 +45,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm: Chạy và đọc kết quả mô hình gốc v1, chọn DI với ngưỡng 0,80 làm chỉ số chính, và đo đường khiếu nại ở v1.
 - Điều học được: Một mô hình có thể trông công bằng theo thước đo này mà bất công theo thước đo khác. Nhãn là quyết định cũ của nhân viên, nên phải hỏi nhãn đo điều gì trước khi chọn chỉ số.
+
+### @anhphongtrng
+
+- Việc đã làm: Cấu hình và huấn luyện DriverFast v2, đối chiếu kết quả với v1, giải thích một quyết định từ chối, soạn thư cho ứng viên và rà báo cáo nhà cung cấp ở Phần B.
+- Điều học được: Tỷ lệ duyệt giữa các nhóm có thể cân bằng hơn trong khi chênh lệch TPR hoặc PPV tăng. Cần đọc các chỉ số cùng nhau và cân nhắc giới hạn của nhãn tuyển dụng lịch sử.
