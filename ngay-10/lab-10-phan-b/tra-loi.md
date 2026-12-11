@@ -29,8 +29,8 @@ Thước đo chọn trong: DI, EO, EOdds, PP. Lý do một câu, theo cây chọ
 
 ## 3 · Đường khiếu nại
 
-- Ở v1, nhóm khu vực phải thêm nhiều điểm nhất: …
-- Số điểm trung bình nhóm đó phải thêm: …
+- Ở v1, nhóm khu vực phải thêm nhiều điểm nhất: TINH_LAN_CAN
+- Số điểm trung bình nhóm đó phải thêm: 13,42
 - Ở v2 khoảng cách đó thay đổi thế nào, và vì sao vẫn còn dù v2 không dùng cột khu vực: …
 
 ## 4 · Thiếu nhân khẩu học
