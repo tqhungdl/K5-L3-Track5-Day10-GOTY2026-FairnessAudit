@@ -93,25 +93,17 @@
 
 ## Bộ máy quản trị AI
 
-Điền ở Ngày 9.
-
-> Thay dòng "Điền ở Ngày 9." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Ủy ban Quản trị AI: ai chủ trì, thành viên, nhịp họp, và cách nối với Hội đồng quản trị dữ liệu (Ngày 2): <...>
-> - Ba tuyến cho AI: ai ở tuyến 1, 2, 3, và người kiểm định báo cáo cho ai: <link ngay-09/ba-tuyen.csv>
-> - Chính sách AI (bản phác thảo) và ba sử dụng bị cấm quan trọng nhất: <link capstone/khung-ai/chinh-sach-ai.md>
-> - Sổ đăng ký AI: số hệ thống theo từng cấp nội bộ, ai giữ sổ, nhịp cập nhật: <link capstone/khung-ai/so-dang-ky-ai.csv>
-> - Quy trình tiếp nhận: cấp nào ai phê duyệt, cần bằng chứng gì: <...>
-> - Hệ thống sẽ làm đánh giá tác động trước Checkpoint 2, và phần nào dùng lại từ DPIA Ngày 6: <link capstone/khung-ai/danh-gia-tac-dong.md>
+- Ủy ban Quản trị AI do Giám đốc Rủi ro chủ trì, gồm chủ hệ thống nghiệp vụ, Trưởng phòng Rủi ro AI, Cán bộ bảo vệ dữ liệu cá nhân, Pháp chế và đại diện kiểm định; họp hằng tháng và khi có sự cố nghiêm trọng. Ủy ban nhận đại diện Hội đồng quản trị dữ liệu; cơ chế RACI Ngày 2 cần đối chiếu bản nhóm từ fork trước vì chưa có trong workspace.
+- Tuyến 1 là các chủ hệ thống nghiệp vụ; tuyến 2 gồm Trưởng phòng Rủi ro AI, Cán bộ bảo vệ dữ liệu cá nhân và Nhóm Kiểm định mô hình; tuyến 3 là Kiểm toán nội bộ. Nhóm Kiểm định ký báo cáo độc lập và báo cáo Giám đốc Rủi ro, không tự phê duyệt hệ thống.
+- Chính sách AI bản phác thảo ở `capstone/khung-ai/chinh-sach-ai.md`; các cấm trọng yếu gồm suy luận cảm xúc từ sinh trắc, dùng dân tộc/tôn giáo/quốc tịch hoặc biến đại diện để quyết định về người, và chấm điểm người từ hành vi ngoài nền tảng để quyết định việc làm/dịch vụ.
+- Sổ `capstone/khung-ai/so-dang-ky-ai.csv` có 7 hệ thống AI: 4 cấp 3 và 3 cấp 2; Trưởng phòng Rủi ro AI giữ sổ, cập nhật khi tiếp nhận/thay đổi và xác nhận hằng quý. Các hồ sơ trong bản làm việc đang chờ phê duyệt.
+- Tiếp nhận theo quy tắc R0–R3 trong `du-lieu/quy-tac-phan-cap.md`: R0 bị từ chối; hồ sơ thiếu được trả bổ sung; cấp 1 do chủ hệ thống phê duyệt, cấp 2 do Trưởng phòng Rủi ro AI phê duyệt (thêm DPO nếu có dữ liệu cá nhân), cấp 3 do Ủy ban phê duyệt sau báo cáo Nhóm Kiểm định (thêm DPO nếu có dữ liệu cá nhân).
+- DriverFast được đánh giá tác động trước khi xem xét phê duyệt tại `capstone/khung-ai/danh-gia-tac-dong.md`. DPIA Ngày 6 chưa có trong workspace nên chưa thể xác nhận phần nào được dùng lại; cần gắn DPIA gốc và đối chiếu luồng dữ liệu, căn cứ, thời hạn lưu và biện pháp bảo vệ.
 
 ## Công bằng và minh bạch của mô hình
 
-Điền ở Ngày 10.
-
-> Thay dòng "Điền ở Ngày 10." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Chỉ số công bằng chính và ngưỡng cho hệ thống ra quyết định về người (tuyển dụng, thưởng, khóa tài khoản), và vì sao: <...>
-> - Thuộc tính được đo công bằng, và dữ liệu để đo được giữ ở đâu, ai được xem: <...>
-> - Ai chạy kiểm định công bằng, bao lâu một lần, kết quả gửi cho ai: <link ngay-10/kiem-dinh.md>
-> - Thư từ chối và kênh khiếu nại: ai viết, ai trả lời, trong bao lâu: <...>
-> - Model card: ai sở hữu, cập nhật khi nào: <link capstone/khung-ai/model-card.md>
+- Chỉ số chính là DI với ngưỡng 0,80 để sàng lọc chênh lệch tỷ lệ duyệt; theo dõi thêm TPR và PPV vì nhãn lịch sử có thể mang thiên lệch và DI không phát hiện mọi dạng bỏ sót. Không coi ngưỡng này là kết luận pháp lý; áp dụng cho hệ thống ảnh hưởng việc làm, thu nhập, thưởng hoặc quyền dùng dịch vụ.
+- Kiểm định theo giới tính, nhóm tuổi và khu vực; các thuộc tính kiểm định được giữ tách khỏi đặc trưng mô hình trong vùng dữ liệu hạn chế, chỉ Cán bộ bảo vệ dữ liệu cá nhân và Nhóm Kiểm định mô hình được truy cập dữ liệu dòng; Ủy ban nhận báo cáo tổng hợp.
+- Nhóm Kiểm định mô hình chạy kiểm định ít nhất hằng quý và sau thay đổi mô hình, dữ liệu, ngưỡng hoặc mục đích; kết quả, cỡ mẫu và độ bất định gửi cho chủ hệ thống, Trưởng phòng Rủi ro AI, Cán bộ bảo vệ dữ liệu cá nhân và Ủy ban. Tham chiếu `ngay-10/kiem-dinh.md` và các kết quả trong `ket-qua/`.
+- Trưởng phòng Tuyển dụng tài xế bảo đảm thư từ chối nêu lý do bằng lời thường và cách liên hệ; nhân viên tuyển dụng nhận yêu cầu sửa thông tin/xem xét lại và ghi lại quyết định. Đề xuất SLA nội bộ ban đầu là phản hồi trong 10 ngày làm việc; cần owner xác nhận trước khi áp dụng.
+- Model card `capstone/khung-ai/model-card.md` do Trưởng phòng Tuyển dụng tài xế sở hữu, cập nhật sau mỗi thay đổi đặc trưng, dữ liệu, mô hình, ngưỡng hoặc mục đích, và rà soát ít nhất hằng năm.

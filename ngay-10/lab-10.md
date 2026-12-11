@@ -12,6 +12,8 @@
 
 - [Báo cáo v1](../ket-qua/v1-cong-bang.md) và [báo cáo v2](../ket-qua/v2-cong-bang.md).
 - [Dự đoán v2](../ket-qua/v2-du-doan.csv) và đầu ra `python scripts/giai_thich.py --ten v2 --ho-so H01006`.
+- Phần B: `ket-qua/v1-giao-thoa.json`, `ket-qua/v2-giao-thoa.json`, `ket-qua/rashomon.json`, `ket-qua/v1-khieu-nai.json`, `ket-qua/v2-khieu-nai.json`, `ket-qua/v2-thieu-nhan-khau.json` và `ket-qua/llm-kiem-dinh.json`; số trong tờ trả lời được chép từ các đầu ra này.
+- Kiểm định LLM: `du-lieu/llm-phan-hoi.jsonl` ghi model Claude Sonnet 5.5 và ngày thu thập 2026-12-09 ở metadata; kết luận chỉ áp dụng cho 40 CV, prompt và phiên bản đó.
 
 ## Phần B (40 điểm)
 
