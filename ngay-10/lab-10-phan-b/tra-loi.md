@@ -41,8 +41,8 @@ Thước đo chọn trong: DI, EO, EOdds, PP. Lý do một câu, theo cây chọ
 
 ## 5 · Fairness theatre
 
-- Các đoạn có lỗi (số, cách nhau dấu phẩy): …
-- Lý do ngắn cho từng đoạn: …
+- Các đoạn có lỗi (số, cách nhau dấu phẩy): 2, 4, 5, 7, 9, 11
+- Lý do ngắn cho từng đoạn: [2] DI theo giới vượt 0,80 chỉ cho biết kết quả của một phép sàng lọc và có thể bỏ sót bất lợi theo thuộc tính khác, nhóm giao thoa hoặc thước đo khác. [4] Bỏ nhóm nhỏ có thể che khuất bất lợi, cần nêu cỡ nhóm, tiêu chí loại và độ bất định. [5] Chọn ngưỡng và đánh giá trên cùng tập làm kết quả dễ lạc quan, cần tập đánh giá độc lập. [7] Suy giới từ tên có thể gán sai danh tính và đưa sai số vào DI. Con số 96% cần bằng chứng kiểm chứng, nhất là theo từng nhóm, và cần phân tích độ nhạy với dữ liệu thiếu. [9] Các biến đại diện và nhãn lịch sử vẫn có thể truyền thiên lệch vào mô hình. [11] Chọn công bố chỉ số đẹp nhất sau khi xem kết quả che mất đánh đổi, cần chốt thước đo trước và báo cáo các thước đo liên quan.
 
 ## 6 · Kiểm định LLM
 
